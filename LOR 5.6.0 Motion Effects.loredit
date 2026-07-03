@@ -1,0 +1,230 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<sequence saveFileVersion="15" id="9f962d0f-1c1a-4b39-8a34-ac0e7d924b31" totalCentiseconds="5385" WaveHeight="2" TimingGridIdx="0" DragEventsWithTimings="True" DefaultMotionEffectRows="2" ChaseClearFirst="True" ChaseSameRowType="True" ChaseType="0" author="Light-O-Rama" createdAt="3/1/2021 10:07 PM" musicArtist="John Bartmann" musicTitle="Happy Clappy" musicAlbum="Public Domain Soundtrack Music: Album One" NameAreaWidth="255" ZoomWidth="15" ZoomHeight="16" musicFilename="Samples\John Bartmann - Happy Clappy.mp3" GridView="Show All Items" StartColor="FFFF0000" EndColor="FF00FF00">
+  <PreviewClass id="72c73993-59cc-42c1-9b4b-01deccd52fdb" BackgroundFile="" Brightness="20" Revision="4" Name="LOR 5.6.0">
+    <PropClass id="01bdf1f2-14e2-4815-98ed-ac066b034de3" BulbShape="Square" ChannelGrid="Regular,11,1,150,0,;Regular,12,1,150,0,;Regular,13,1,150,0,;Regular,14,1,150,0,;Regular,15,1,150,0,;Regular,16,1,150,0,;Regular,17,1,150,0,;Regular,18,1,150,0,;Regular,19,1,150,0,;Regular,1A,1,150,0,;Regular,1B,1,150,0,;Regular,1C,1,150,0,;Regular,1D,1,150,0,;Regular,1E,1,150,0,;Regular,1F,1,150,0,;Regular,20,1,150,0," Comment="" CustomBulbColor="FFFFFF80" DeviceType="LOR" DimmingCurveName="PixelCurve" IndividualChannels="False" LegacySequenceMethod="" MaxChannels="510" Opacity="255" PreviewBulbSize="5" RgbOrder="RGB order" MasterPropId="" SeparateIds="True" StartLocation="Bottom Left" StringType="RGB" TraditionalColors="" TraditionalType="Multicolor_string_1_ch" EffectBulbSize="1" Tag="" Name="Matrix 16x50" Parm1="16" Parm2="50" Parm3="0">
+      <shape ShapeName="Matrix-Horizontal-Rectangle" OffsetX="0.3171003" OffsetY="0.6887804" ScaleX="1.09902" ScaleY="0.4040668" Radians="0" />
+    </PropClass>
+    <PropClass id="44e50f09-247a-4284-8e35-10bf79fd709a" BulbShape="Square" ChannelGrid="Aux A,11,1,150,0,;Aux A,12,1,150,0,;Aux A,13,1,150,0,;Aux A,14,1,150,0,;Aux A,15,1,150,0,;Aux A,16,1,150,0,;Aux A,17,1,150,0,;Aux A,18,1,150,0," Comment="" CustomBulbColor="FFFFFF80" DeviceType="LOR" DimmingCurveName="PixelCurve" IndividualChannels="False" LegacySequenceMethod="" MaxChannels="510" Opacity="255" PreviewBulbSize="4" RgbOrder="RGB order" MasterPropId="" SeparateIds="True" StartLocation="Bottom Left" StringType="RGB" TraditionalColors="" TraditionalType="Channel_per_color" EffectBulbSize="1" Tag="" Name="ribbons 1-8" Parm1="8" Parm2="50" Parm3="0">
+      <shape ShapeName="Matrix-Vertical-Quad">
+        <point x="-0.6473039" y="0.3370143" />
+        <point x="-0.5699385" y="0.425639" />
+        <point x="-0.5623376" y="-0.6574731" />
+        <point x="-0.8530632" y="-0.6307411" />
+      </shape>
+    </PropClass>
+    <PropClass id="f3634a26-bd7b-4bc0-986d-8a791c56b420" BulbShape="Square" ChannelGrid="Aux A,19,1,150,0,;Aux A,1A,1,150,0,;Aux A,1B,1,150,0,;Aux A,1C,1,150,0,;Aux A,1D,1,150,0,;Aux A,1E,1,150,0,;Aux A,1F,1,150,0,;Aux A,20,1,150,0," Comment="" CustomBulbColor="FFFFFF80" DeviceType="LOR" DimmingCurveName="PixelCurve" IndividualChannels="False" LegacySequenceMethod="" MaxChannels="510" Opacity="255" PreviewBulbSize="4" RgbOrder="RGB order" MasterPropId="" SeparateIds="True" StartLocation="Bottom Left" StringType="RGB" TraditionalColors="" TraditionalType="Channel_per_color" EffectBulbSize="1" Tag="" Name="ribbons 9-16" Parm1="8" Parm2="50" Parm3="0">
+      <shape ShapeName="Matrix-Vertical-Quad">
+        <point x="-0.5703995" y="0.4258332" />
+        <point x="-0.4963261" y="0.3386304" />
+        <point x="-0.3185502" y="-0.6229721" />
+        <point x="-0.5639524" y="-0.6586734" />
+      </shape>
+    </PropClass>
+    <PropClass id="2bdf3ee4-9508-4d9d-8290-f56c60c3b017" BulbShape="Square" ChannelGrid="Regular,01,1,1,0,White;Regular,01,2,2,0,White;Regular,01,3,3,0,White;Regular,01,4,4,0,White;Regular,01,5,5,0,White;Regular,01,6,6,0,White" Comment="" CustomBulbColor="FFFFFF80" DeviceType="LOR" DimmingCurveName="None" IndividualChannels="False" LegacySequenceMethod="" MaxChannels="16" Opacity="255" PreviewBulbSize="2" RgbOrder="RGB order" MasterPropId="" SeparateIds="False" StartLocation="n/a" StringType="Traditional" TraditionalColors="White" TraditionalType="Channel_per_color" EffectBulbSize="1" Tag="" Name="Star6-white" Parm1="20" Parm2="30" Parm3="40" Parm4="50" Parm5="60" Parm6="70" Parm7="0" Parm8="0" Parm9="0" Parm10="0">
+      <shape ShapeName="Stars Nested" OffsetX="-0.5699385" OffsetY="0.5101918" ScaleX="0.2343928" ScaleY="0.38406" Radians="0" />
+    </PropClass>
+    <PropClass id="9f6e10af-b65f-46bd-ab7f-731764724727" BulbShape="Square" ChannelGrid="Regular,40,1,150,0,;Regular,41,1,150,0,;Regular,42,1,150,0,;Regular,43,1,150,0,;Regular,44,1,150,0,;Regular,45,1,150,0,;Regular,46,1,150,0,;Regular,47,1,150,0," Comment="" CustomBulbColor="FFFFFF80" DeviceType="LOR" DimmingCurveName="PixelCurve" IndividualChannels="False" LegacySequenceMethod="" MaxChannels="150" Opacity="255" PreviewBulbSize="5" RgbOrder="RGB order" MasterPropId="" SeparateIds="True" StartLocation="Bottom Back CCW" StringType="RGB" TraditionalColors="" TraditionalType="Channel_per_color" EffectBulbSize="2" Tag="Pixel_Tree" Name="Pixel Tree 16x25-Back" Parm1="8" Parm2="50" Parm3="1" Parm4="5" Parm5="2" Parm6="0" Parm7="4">
+      <shape ShapeName="Tree 360 wedges" OffsetX="0.6267067" OffsetY="-0.17805" ScaleX="0.3420579" ScaleY="0.8754541" Radians="0" />
+    </PropClass>
+    <PropClass id="e75e049c-ef5e-44e5-aa60-0d110e30a83d" BulbShape="Square" ChannelGrid="Regular,21,1,300,0,;Regular,22,1,300,0,;Regular,23,1,300,0,;Regular,24,1,300,0,;Regular,25,1,300,0,;Regular,26,1,300,0," Comment="" CustomBulbColor="FFFFFF80" DeviceType="LOR" DimmingCurveName="PixelCurve" IndividualChannels="False" LegacySequenceMethod="" MaxChannels="510" Opacity="255" PreviewBulbSize="5" RgbOrder="RGB order" MasterPropId="" SeparateIds="True" StartLocation="Bottom Left" StringType="RGB" TraditionalColors="" TraditionalType="Multicolor_string_1_ch" EffectBulbSize="1" Tag="" Name="Matrix 24x25" Parm1="6" Parm2="100" Parm3="3">
+      <shape ShapeName="Matrix-Horizontal-Rectangle" OffsetX="0.04242131" OffsetY="0.01813018" ScaleX="0.5449893" ScaleY="0.6366231" Radians="0" />
+    </PropClass>
+    <PropGroup id="0a3d5d46-6282-4f95-88bf-9290f24a7b5c" Arrangement="Horizontal" PreviewResFactor="1" EffectBulbSize="1" Tag="Pixel_Tree" Name="Ribbons 1-16">
+      <member id="44e50f09-247a-4284-8e35-10bf79fd709a" orientation="normal" top="0" left="0" />
+      <member id="f3634a26-bd7b-4bc0-986d-8a791c56b420" orientation="normal" top="0" left="0" />
+      <MotionRowDefaults>
+        <MotionRowDefault id="b9ba6a42-9f32-45a7-9a75-1e310b9836dd" name="Effects All Ribbons" />
+        <MotionRowDefault id="6b68f400-6f9d-440d-851c-e332fc6dcbd1" name="Effects ccr01" subx="0" suby="0" subw="0.0625" subh="1" />
+        <MotionRowDefault id="9aa7a9f2-85c9-4b54-8edc-a36e41e0a2af" name="Effects ccr02" subx="0.0625" suby="0" subw="0.0625" subh="1" />
+        <MotionRowDefault id="a2cb66cc-c533-4603-8cfd-c8183665dc4b" name="Effects ccr03" subx="0.125" suby="0" subw="0.0625" subh="1" />
+        <MotionRowDefault id="95691c5b-849c-4ebb-b080-b1cbdd3a14c0" name="Effects ccr04" subx="0.1875" suby="0" subw="0.0625" subh="1" />
+        <MotionRowDefault id="28aae9dc-6e6d-4f4c-8c2e-a05f1ffcb382" name="Effects ccr05" subx="0.25" suby="0" subw="0.0625" subh="1" />
+        <MotionRowDefault id="27c4d471-fc48-47fc-bbd0-972ffd2fe4d8" name="Effects ccr06" subx="0.3125" suby="0" subw="0.0625" subh="1" />
+        <MotionRowDefault id="228cc981-05f0-4835-b1a3-17bff6a15265" name="Effects ccr07" subx="0.375" suby="0" subw="0.0625" subh="1" />
+        <MotionRowDefault id="96f13b4d-e357-49b4-b5cb-5c7457631805" name="Effects ccr08" subx="0.4375" suby="0" subw="0.0625" subh="1" />
+        <MotionRowDefault id="c4e9591b-ef0f-4e29-a870-4ee2cd566883" name="Effects ccr09" subx="0.5" suby="0" subw="0.0625" subh="1" />
+        <MotionRowDefault id="86c1df53-8e3c-495c-bbb8-e5829a3c4314" name="Effects ccr10" subx="0.5625" suby="0" subw="0.0625" subh="1" />
+        <MotionRowDefault id="e23def00-93f0-46fb-893c-66dbaa5b82c1" name="Effects ccr11" subx="0.625" suby="0" subw="0.0625" subh="1" />
+        <MotionRowDefault id="74886015-c81d-4a9e-b582-d6443b4cd3e1" name="Effects ccr12" subx="0.6875" suby="0" subw="0.0625" subh="1" />
+        <MotionRowDefault id="7c329d94-bc5e-42af-b9b1-a1918bc4c987" name="Effects ccr13" subx="0.75" suby="0" subw="0.0625" subh="1" />
+        <MotionRowDefault id="2d711af9-932f-420c-92af-60ab9f3f87a1" name="Effects ccr14" subx="0.8125" suby="0" subw="0.0625" subh="1" />
+        <MotionRowDefault id="c7168a81-4b71-4728-b2d1-10536ef536d4" name="Effects ccr15" subx="0.875" suby="0" subw="0.0625" subh="1" />
+        <MotionRowDefault id="54f5f3aa-f25b-4a4c-b787-303122b26fef" name="Effects ccr16" subx="0.9375" suby="0" subw="0.0625" subh="1" />
+      </MotionRowDefaults>
+    </PropGroup>
+    <PropGroup id="192d1a26-449c-4e63-b0c4-5f53b9ff4c19" Arrangement="HorizontalTop" PreviewResFactor="1" EffectBulbSize="1" Tag="" Name="Ribbons+6ch Star">
+      <member id="44e50f09-247a-4284-8e35-10bf79fd709a" orientation="normal" top="0" left="0" />
+      <member id="f3634a26-bd7b-4bc0-986d-8a791c56b420" orientation="normal" top="0" left="0" />
+      <member id="2bdf3ee4-9508-4d9d-8290-f56c60c3b017" orientation="flip_vertical" top="0" left="0" />
+      <MotionRowDefaults>
+        <MotionRowDefault id="7e456d09-8e9e-46d0-bf7d-2586665c4c24" name="Effects SUPERSTAR" />
+      </MotionRowDefaults>
+    </PropGroup>
+  </PreviewClass>
+  <BeatChannels MaxDisplayedRows="10" />
+  <SequenceProps>
+    <SeqProp id="01bdf1f2-14e2-4815-98ed-ac066b034de3" name="Matrix 16x50" EnablePixelChannels="0" OverlayMotionRows="0">
+      <track id="767f4ff1-ac6b-40d3-9e4b-0dc765ef5c2b" name="Effects 01">
+        <effect startCentisecond="0" endCentisecond="4947" intensity="100" settings="Mix_Alpha_Blend|0|0|full|10|lightorama_audio:FF0000FF,1;FFFF0000,1;FF00FF00,0;FFFFFF00,1;FFFFFFFF,0;FF000000,0:6,R59R3000,middle,vertically,wave_outline,False,True|lightorama_none:FFFF0000,1;FF00FF00,1;FF0000FF,0;FFFFFF00,0;FFFFFFFF,0;FF000000,0:" />
+        <effect startCentisecond="4947" endCentisecond="5000" startIntensity="100" endIntensity="0" settings="Mix_Alpha_Blend|0|0|full|10|lightorama_audio:FF0000FF,1;FFFF0000,1;FF00FF00,0;FFFFFF00,1;FFFFFFFF,0;FF000000,0:6,R59R3000,middle,vertically,wave_outline,False,True|lightorama_none:FFFF0000,1;FF00FF00,1;FF0000FF,0;FFFFFF00,0;FFFFFFFF,0;FF000000,0:" />
+      </track>
+      <track id="fbedbce2-c9b0-49fc-8799-14b713a04987" name="Effects 02">
+        <effect startCentisecond="4950" endCentisecond="4997" startIntensity="0" endIntensity="100" settings="Mix_Alpha_Blend|0|0|full|10|lightorama_text:FFFF0000,1;FF00FF00,1;FF0000FF,0;FFFFFF00,0;FFFFFFFF,0;FF000000,0:%3CFONT%20face%3D%22Arial%20Narrow%22%3ELOR%20%3CFONT%20color%3D%2300ff00%3E5.6.0%3C%2FFONT%3E%3C%2FFONT%3E,71,none,0,10,,12,repeat_at_speed,False,reverse,False|lightorama_none:FFFF0000,1;FF00FF00,1;FF0000FF,0;FFFFFF00,0;FFFFFFFF,0;FF000000,0:" />
+        <effect startCentisecond="4997" endCentisecond="5324" intensity="100" settings="Mix_Alpha_Blend|0|0|full|10|lightorama_text:FFFF0000,1;FF00FF00,1;FF0000FF,0;FFFFFF00,0;FFFFFFFF,0;FF000000,0:%3CFONT%20face%3D%22Arial%20Narrow%22%3ELOR%20%3CFONT%20color%3D%2300ff00%3E5.6.0%3C%2FFONT%3E%3C%2FFONT%3E,71,none,0,10,,12,repeat_at_speed,False,reverse,False|lightorama_none:FFFF0000,1;FF00FF00,1;FF0000FF,0;FFFFFF00,0;FFFFFFFF,0;FF000000,0:" />
+        <effect startCentisecond="5324" endCentisecond="5369" startIntensity="100" endIntensity="0" settings="Mix_Alpha_Blend|0|0|full|10|lightorama_text:FFFF0000,1;FF00FF00,1;FF0000FF,0;FFFFFF00,0;FFFFFFFF,0;FF000000,0:%3CFONT%20face%3D%22Arial%20Narrow%22%3ELOR%20%3CFONT%20color%3D%2300ff00%3E5.6.0%3C%2FFONT%3E%3C%2FFONT%3E,71,none,0,10,,12,repeat_at_speed,False,reverse,False|lightorama_none:FFFF0000,1;FF00FF00,1;FF0000FF,0;FFFFFF00,0;FFFFFFFF,0;FF000000,0:" />
+      </track>
+    </SeqProp>
+    <SeqProp id="44e50f09-247a-4284-8e35-10bf79fd709a" name="ribbons 1-8" EnablePixelChannels="0" OverlayMotionRows="0">
+      <track id="dfeb37fe-7f89-4af6-9c02-aa2ed33d8e4d" name="Effects 01" />
+      <track id="36cb197c-ece5-461b-9378-6a023258662b" name="Effects 02" />
+    </SeqProp>
+    <SeqProp id="f3634a26-bd7b-4bc0-986d-8a791c56b420" name="ribbons 9-16" EnablePixelChannels="0" OverlayMotionRows="0">
+      <track id="6c89f799-4a90-429f-8bf8-ed164b7ccb16" name="Effects 01" />
+      <track id="66e9dded-606c-4d0e-86e8-3a08a5faf6e9" name="Effects 02" />
+    </SeqProp>
+    <SeqProp id="2bdf3ee4-9508-4d9d-8290-f56c60c3b017" name="Star6-white" EnablePixelChannels="0" OverlayMotionRows="0">
+      <track id="18b31008-3d23-4b18-8fe2-77b9b35ee0e1" name="Effects 01">
+        <effect startCentisecond="0" endCentisecond="5121" intensity="100" settings="Mix_Alpha_Blend|0|0|full|10|lightorama_audio:FF0000FF,0;FFFF0000,0;FF00FF00,0;FFFFFF00,0;FFFFFFFF,0;FF000000,0:-7,R59R3000,bottom,horizontally,color_organ_freq,True,False|lightorama_none:FFFF0000,1;FF00FF00,1;FF0000FF,0;FFFFFF00,0;FFFFFFFF,0;FF000000,0:" />
+        <effect startCentisecond="5121" endCentisecond="5366" startIntensity="100" endIntensity="0" settings="Mix_Alpha_Blend|0|0|full|10|lightorama_audio:FF0000FF,0;FFFF0000,0;FF00FF00,0;FFFFFF00,0;FFFFFFFF,0;FF000000,0:-7,R59R3000,bottom,horizontally,color_organ_freq,True,False|lightorama_none:FFFF0000,1;FF00FF00,1;FF0000FF,0;FFFFFF00,0;FFFFFFFF,0;FF000000,0:" />
+      </track>
+    </SeqProp>
+    <SeqProp id="9f6e10af-b65f-46bd-ab7f-731764724727" name="Pixel Tree 16x25-Back" EnablePixelChannels="0" OverlayMotionRows="1">
+      <track id="d80bba48-1528-42dc-a716-a25fe7838974" name="Effects 01">
+        <effect startCentisecond="0" endCentisecond="5385" intensity="100" settings="Mix_Alpha_Blend|0|0|full|10|lightorama_audio:FF0000FF,1;FFFF0000,1;FF00FF00,0;FFFFFF00,1;FFFFFFFF,0;FF000000,0:6,R59R3000,bottom,horizontally,color_organ_freq,False,False|lightorama_none:FFFF0000,1;FF00FF00,1;FF0000FF,0;FFFFFF00,0;FFFFFFFF,0;FF000000,0:" />
+      </track>
+      <track id="40d72243-a36e-470c-befa-8d7f1daa9e8e" name="Effects 02" />
+    </SeqProp>
+    <SeqProp id="e75e049c-ef5e-44e5-aa60-0d110e30a83d" name="Matrix 24x25" EnablePixelChannels="0" OverlayMotionRows="0">
+      <track id="ac77b6fb-b107-46cc-9209-61c864e3c3fe" name="Effects 01">
+        <effect startCentisecond="0" endCentisecond="4997" intensity="100" settings="Mix_Alpha_Blend|0|0|full|10|lightorama_audio:FF0000FF,1;FFFF0000,1;FF00FF00,0;FFFFFF00,1;FFFFFFFF,0;FF000000,0:-29,R59R3000,middle,vertically,spectrum,False,False|lightorama_none:FFFF0000,1;FF00FF00,1;FF0000FF,0;FFFFFF00,0;FFFFFFFF,0;FF000000,0:" />
+        <effect startCentisecond="4997" endCentisecond="5153" startIntensity="100" endIntensity="0" settings="Mix_Alpha_Blend|0|0|full|10|lightorama_audio:FF0000FF,1;FFFF0000,1;FF00FF00,0;FFFFFF00,1;FFFFFFFF,0;FF000000,0:-29,R59R3000,middle,vertically,spectrum,False,False|lightorama_none:FFFF0000,1;FF00FF00,1;FF0000FF,0;FFFFFF00,0;FFFFFFFF,0;FF000000,0:" />
+      </track>
+      <track id="91f340c8-3709-4e45-b4d4-d1ea98e0fb14" name="Effects 02" />
+    </SeqProp>
+    <SeqProp id="0a3d5d46-6282-4f95-88bf-9290f24a7b5c" name="Ribbons 1-16" EnablePixelChannels="0" OverlayMotionRows="0">
+      <track id="b9ba6a42-9f32-45a7-9a75-1e310b9836dd" name="Effects All Ribbons">
+        <effect startCentisecond="0" endCentisecond="5121" intensity="100" settings="Mix_Alpha_Blend|0|0|full|10|lightorama_audio:FF0000FF,1;FFFF0000,1;FF00FF00,0;FFFFFF00,1;FFFFFFFF,0;FF000000,0:27,R67R3000,bottom,horizontally,color_organ_pitch,False,False|lightorama_none:FFFF0000,1;FF00FF00,1;FF0000FF,0;FFFFFF00,0;FFFFFFFF,0;FF000000,0:" />
+        <effect startCentisecond="5121" endCentisecond="5373" startIntensity="100" endIntensity="0" settings="Mix_Alpha_Blend|0|0|full|10|lightorama_audio:FF0000FF,1;FFFF0000,1;FF00FF00,0;FFFFFF00,1;FFFFFFFF,0;FF000000,0:27,R67R3000,bottom,horizontally,color_organ_pitch,False,False|lightorama_none:FFFF0000,1;FF00FF00,1;FF0000FF,0;FFFFFF00,0;FFFFFFFF,0;FF000000,0:" />
+      </track>
+      <track id="6b68f400-6f9d-440d-851c-e332fc6dcbd1" name="Effects ccr01" subx="0" suby="0" subw="0.0625" subh="1" />
+      <track id="9aa7a9f2-85c9-4b54-8edc-a36e41e0a2af" name="Effects ccr02" subx="0.0625" suby="0" subw="0.0625" subh="1" />
+      <track id="a2cb66cc-c533-4603-8cfd-c8183665dc4b" name="Effects ccr03" subx="0.125" suby="0" subw="0.0625" subh="1" />
+      <track id="95691c5b-849c-4ebb-b080-b1cbdd3a14c0" name="Effects ccr04" subx="0.1875" suby="0" subw="0.0625" subh="1" />
+      <track id="28aae9dc-6e6d-4f4c-8c2e-a05f1ffcb382" name="Effects ccr05" subx="0.25" suby="0" subw="0.0625" subh="1" />
+      <track id="27c4d471-fc48-47fc-bbd0-972ffd2fe4d8" name="Effects ccr06" subx="0.3125" suby="0" subw="0.0625" subh="1" />
+      <track id="228cc981-05f0-4835-b1a3-17bff6a15265" name="Effects ccr07" subx="0.375" suby="0" subw="0.0625" subh="1" />
+      <track id="96f13b4d-e357-49b4-b5cb-5c7457631805" name="Effects ccr08" subx="0.4375" suby="0" subw="0.0625" subh="1" />
+      <track id="c4e9591b-ef0f-4e29-a870-4ee2cd566883" name="Effects ccr09" subx="0.5" suby="0" subw="0.0625" subh="1" />
+      <track id="86c1df53-8e3c-495c-bbb8-e5829a3c4314" name="Effects ccr10" subx="0.5625" suby="0" subw="0.0625" subh="1" />
+      <track id="e23def00-93f0-46fb-893c-66dbaa5b82c1" name="Effects ccr11" subx="0.625" suby="0" subw="0.0625" subh="1" />
+      <track id="74886015-c81d-4a9e-b582-d6443b4cd3e1" name="Effects ccr12" subx="0.6875" suby="0" subw="0.0625" subh="1" />
+      <track id="7c329d94-bc5e-42af-b9b1-a1918bc4c987" name="Effects ccr13" subx="0.75" suby="0" subw="0.0625" subh="1" />
+      <track id="2d711af9-932f-420c-92af-60ab9f3f87a1" name="Effects ccr14" subx="0.8125" suby="0" subw="0.0625" subh="1" />
+      <track id="c7168a81-4b71-4728-b2d1-10536ef536d4" name="Effects ccr15" subx="0.875" suby="0" subw="0.0625" subh="1" />
+      <track id="54f5f3aa-f25b-4a4c-b787-303122b26fef" name="Effects ccr16" subx="0.9375" suby="0" subw="0.0625" subh="1" />
+    </SeqProp>
+    <SeqProp id="192d1a26-449c-4e63-b0c4-5f53b9ff4c19" name="Ribbons+6ch Star" EnablePixelChannels="0" OverlayMotionRows="0">
+      <track id="7e456d09-8e9e-46d0-bf7d-2586665c4c24" name="Effects SUPERSTAR" />
+    </SeqProp>
+  </SequenceProps>
+  <ArchivedProps />
+  <RgbAggregates />
+  <TimingGrids>
+    <TimingGridFixed name="Fixed 0.5" spacing="50" />
+  </TimingGrids>
+  <BeatView />
+  <PropViews>
+    <PropView name="Show All Items" verson="2" zoom="0" scrollh="0" scrollv="0">
+      <ViewMember id="9f6e10af-b65f-46bd-ab7f-731764724727" category="Item_Summary" expand="1">
+        <ViewMember id="9f6e10af-b65f-46bd-ab7f-731764724727" category="Motion_Effects" expand="1">
+          <ViewMember id="d80bba48-1528-42dc-a716-a25fe7838974" category="Event_Collection" />
+          <ViewMember id="40d72243-a36e-470c-befa-8d7f1daa9e8e" category="Event_Collection" />
+        </ViewMember>
+      </ViewMember>
+      <ViewMember id="01bdf1f2-14e2-4815-98ed-ac066b034de3" category="Item_Summary" expand="1">
+        <ViewMember id="01bdf1f2-14e2-4815-98ed-ac066b034de3" category="Motion_Effects" expand="1">
+          <ViewMember id="767f4ff1-ac6b-40d3-9e4b-0dc765ef5c2b" category="Event_Collection" />
+          <ViewMember id="fbedbce2-c9b0-49fc-8799-14b713a04987" category="Event_Collection" />
+        </ViewMember>
+      </ViewMember>
+      <ViewMember id="0a3d5d46-6282-4f95-88bf-9290f24a7b5c" category="Item_Summary" expand="1">
+        <ViewMember id="0a3d5d46-6282-4f95-88bf-9290f24a7b5c" category="Motion_Effects" expand="1">
+          <ViewMember id="b9ba6a42-9f32-45a7-9a75-1e310b9836dd" category="Event_Collection" />
+          <ViewMember id="6b68f400-6f9d-440d-851c-e332fc6dcbd1" category="Event_Collection" />
+          <ViewMember id="9aa7a9f2-85c9-4b54-8edc-a36e41e0a2af" category="Event_Collection" />
+          <ViewMember id="a2cb66cc-c533-4603-8cfd-c8183665dc4b" category="Event_Collection" />
+          <ViewMember id="95691c5b-849c-4ebb-b080-b1cbdd3a14c0" category="Event_Collection" />
+          <ViewMember id="28aae9dc-6e6d-4f4c-8c2e-a05f1ffcb382" category="Event_Collection" />
+          <ViewMember id="27c4d471-fc48-47fc-bbd0-972ffd2fe4d8" category="Event_Collection" />
+          <ViewMember id="228cc981-05f0-4835-b1a3-17bff6a15265" category="Event_Collection" />
+          <ViewMember id="96f13b4d-e357-49b4-b5cb-5c7457631805" category="Event_Collection" />
+          <ViewMember id="c4e9591b-ef0f-4e29-a870-4ee2cd566883" category="Event_Collection" />
+          <ViewMember id="86c1df53-8e3c-495c-bbb8-e5829a3c4314" category="Event_Collection" />
+          <ViewMember id="e23def00-93f0-46fb-893c-66dbaa5b82c1" category="Event_Collection" />
+          <ViewMember id="74886015-c81d-4a9e-b582-d6443b4cd3e1" category="Event_Collection" />
+          <ViewMember id="7c329d94-bc5e-42af-b9b1-a1918bc4c987" category="Event_Collection" />
+          <ViewMember id="2d711af9-932f-420c-92af-60ab9f3f87a1" category="Event_Collection" />
+          <ViewMember id="c7168a81-4b71-4728-b2d1-10536ef536d4" category="Event_Collection" />
+          <ViewMember id="54f5f3aa-f25b-4a4c-b787-303122b26fef" category="Event_Collection" />
+        </ViewMember>
+        <ViewMember id="0a3d5d46-6282-4f95-88bf-9290f24a7b5c" category="Member_Props">
+          <ViewMember id="dfeb37fe-7f89-4af6-9c02-aa2ed33d8e4d" category="Event_Collection" />
+          <ViewMember id="36cb197c-ece5-461b-9378-6a023258662b" category="Event_Collection" />
+          <ViewMember id="6c89f799-4a90-429f-8bf8-ed164b7ccb16" category="Event_Collection" />
+          <ViewMember id="66e9dded-606c-4d0e-86e8-3a08a5faf6e9" category="Event_Collection" />
+        </ViewMember>
+      </ViewMember>
+      <ViewMember id="44e50f09-247a-4284-8e35-10bf79fd709a" category="Item_Summary">
+        <ViewMember id="44e50f09-247a-4284-8e35-10bf79fd709a" category="Motion_Effects" expand="1">
+          <ViewMember id="dfeb37fe-7f89-4af6-9c02-aa2ed33d8e4d" category="Event_Collection" />
+          <ViewMember id="36cb197c-ece5-461b-9378-6a023258662b" category="Event_Collection" />
+        </ViewMember>
+      </ViewMember>
+      <ViewMember id="f3634a26-bd7b-4bc0-986d-8a791c56b420" category="Item_Summary">
+        <ViewMember id="f3634a26-bd7b-4bc0-986d-8a791c56b420" category="Motion_Effects" expand="1">
+          <ViewMember id="6c89f799-4a90-429f-8bf8-ed164b7ccb16" category="Event_Collection" />
+          <ViewMember id="66e9dded-606c-4d0e-86e8-3a08a5faf6e9" category="Event_Collection" />
+        </ViewMember>
+      </ViewMember>
+      <ViewMember id="192d1a26-449c-4e63-b0c4-5f53b9ff4c19" category="Item_Summary">
+        <ViewMember id="192d1a26-449c-4e63-b0c4-5f53b9ff4c19" category="Motion_Effects" expand="1">
+          <ViewMember id="7e456d09-8e9e-46d0-bf7d-2586665c4c24" category="Event_Collection" />
+        </ViewMember>
+        <ViewMember id="192d1a26-449c-4e63-b0c4-5f53b9ff4c19" category="Member_Props">
+          <ViewMember id="dfeb37fe-7f89-4af6-9c02-aa2ed33d8e4d" category="Event_Collection" />
+          <ViewMember id="36cb197c-ece5-461b-9378-6a023258662b" category="Event_Collection" />
+          <ViewMember id="6c89f799-4a90-429f-8bf8-ed164b7ccb16" category="Event_Collection" />
+          <ViewMember id="66e9dded-606c-4d0e-86e8-3a08a5faf6e9" category="Event_Collection" />
+          <ViewMember id="2bdf3ee4-9508-4d9d-8290-f56c60c3b017/0-0-0" category="Event_Collection" />
+          <ViewMember id="2bdf3ee4-9508-4d9d-8290-f56c60c3b017/1-0-0" category="Event_Collection" />
+          <ViewMember id="2bdf3ee4-9508-4d9d-8290-f56c60c3b017/2-0-0" category="Event_Collection" />
+          <ViewMember id="2bdf3ee4-9508-4d9d-8290-f56c60c3b017/3-0-0" category="Event_Collection" />
+          <ViewMember id="2bdf3ee4-9508-4d9d-8290-f56c60c3b017/4-0-0" category="Event_Collection" />
+          <ViewMember id="2bdf3ee4-9508-4d9d-8290-f56c60c3b017/5-0-0" category="Event_Collection" />
+          <ViewMember id="18b31008-3d23-4b18-8fe2-77b9b35ee0e1" category="Event_Collection" />
+        </ViewMember>
+      </ViewMember>
+      <ViewMember id="2bdf3ee4-9508-4d9d-8290-f56c60c3b017" category="Item_Summary" expand="1">
+        <ViewMember id="2bdf3ee4-9508-4d9d-8290-f56c60c3b017" category="Motion_Effects" expand="1">
+          <ViewMember id="18b31008-3d23-4b18-8fe2-77b9b35ee0e1" category="Event_Collection" />
+        </ViewMember>
+        <ViewMember id="2bdf3ee4-9508-4d9d-8290-f56c60c3b017" category="Channels">
+          <ViewMember id="2bdf3ee4-9508-4d9d-8290-f56c60c3b017/0-0-0" category="Event_Collection" />
+          <ViewMember id="2bdf3ee4-9508-4d9d-8290-f56c60c3b017/1-0-0" category="Event_Collection" />
+          <ViewMember id="2bdf3ee4-9508-4d9d-8290-f56c60c3b017/2-0-0" category="Event_Collection" />
+          <ViewMember id="2bdf3ee4-9508-4d9d-8290-f56c60c3b017/3-0-0" category="Event_Collection" />
+          <ViewMember id="2bdf3ee4-9508-4d9d-8290-f56c60c3b017/4-0-0" category="Event_Collection" />
+          <ViewMember id="2bdf3ee4-9508-4d9d-8290-f56c60c3b017/5-0-0" category="Event_Collection" />
+        </ViewMember>
+      </ViewMember>
+      <ViewMember id="e75e049c-ef5e-44e5-aa60-0d110e30a83d" category="Item_Summary" expand="1">
+        <ViewMember id="e75e049c-ef5e-44e5-aa60-0d110e30a83d" category="Motion_Effects" expand="1">
+          <ViewMember id="ac77b6fb-b107-46cc-9209-61c864e3c3fe" category="Event_Collection" />
+          <ViewMember id="91f340c8-3709-4e45-b4d4-d1ea98e0fb14" category="Event_Collection" />
+        </ViewMember>
+      </ViewMember>
+    </PropView>
+  </PropViews>
+  <MotionPaks />
+  <pictures />
+</sequence>

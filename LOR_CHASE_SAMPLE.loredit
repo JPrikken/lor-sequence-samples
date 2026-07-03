@@ -1,0 +1,620 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<sequence saveFileVersion="15" id="4002bb4a-3b87-4684-8a93-5090c8ffb7a7" totalCentiseconds="1600" WaveHeight="0" TimingGridIdx="0" DragEventsWithTimings="True" DefaultMotionEffectRows="1" ChaseClearFirst="True" ChaseSameRowType="True" ChaseType="0" author="Dan Baldwin" createdAt="11/9/2004 7:10:42 PM" NameAreaWidth="160" ZoomWidth="15" ZoomHeight="16" GridView="Show All Items" StartColor="FFFF0000" EndColor="FF00FF00">
+  <PreviewClass id="c5071e27-2be1-4c37-94a0-3ae89bedd573" BackgroundFile="" Brightness="20" Revision="1" Name="Imported from LOR_CHASE_SAMPLE.loredit on 5/7/2020">
+    <PropClass id="93543341-75cd-4cff-ae3e-751587ef4a45" BulbShape="Square" ChannelGrid="Regular,01,1,1,0,Red" Comment="" CustomBulbColor="FFFF0000" DeviceType="LOR" DimmingCurveName="None" IndividualChannels="True" MaxChannels="512" Opacity="255" PreviewBulbSize="6" RgbOrder="RGB order" MasterPropId="" SeparateIds="False" StartLocation="Left" StringType="Traditional" TraditionalColors="Red" TraditionalType="Multicolor_string_1_ch" EffectBulbSize="1" Tag="" Name="Unit 01.1" Parm1="32">
+      <shape ShapeName="Bulbs">
+        <point x="-0.6525" y="0.45" />
+        <point x="-0.675" y="0.36" />
+        <point x="-0.6525" y="0.36" />
+        <point x="-0.63" y="0.36" />
+        <point x="-0.6975" y="0.27" />
+        <point x="-0.675" y="0.27" />
+        <point x="-0.6525" y="0.27" />
+        <point x="-0.63" y="0.27" />
+        <point x="-0.6075" y="0.27" />
+        <point x="-0.72" y="0.18" />
+        <point x="-0.6975" y="0.18" />
+        <point x="-0.675" y="0.18" />
+        <point x="-0.6525" y="0.18" />
+        <point x="-0.63" y="0.18" />
+        <point x="-0.6075" y="0.18" />
+        <point x="-0.585" y="0.18" />
+        <point x="-0.72" y="0.09000002" />
+        <point x="-0.6975" y="0.09000002" />
+        <point x="-0.675" y="0.09000002" />
+        <point x="-0.6525" y="0.09000002" />
+        <point x="-0.63" y="0.09000002" />
+        <point x="-0.6075" y="0.09000002" />
+        <point x="-0.585" y="0.09000002" />
+        <point x="-0.6975" y="0" />
+        <point x="-0.675" y="0" />
+        <point x="-0.6525" y="0" />
+        <point x="-0.63" y="0" />
+        <point x="-0.6075" y="0" />
+        <point x="-0.675" y="-0.09000002" />
+        <point x="-0.6525" y="-0.09000002" />
+        <point x="-0.63" y="-0.09000002" />
+        <point x="-0.6525" y="-0.18" />
+      </shape>
+    </PropClass>
+    <PropClass id="2e42eb9a-9444-494d-a5ca-c16b3b1bcc43" BulbShape="Square" ChannelGrid="Regular,01,2,2,0,Yellow" Comment="" CustomBulbColor="FFFFFF00" DeviceType="LOR" DimmingCurveName="None" IndividualChannels="True" MaxChannels="512" Opacity="255" PreviewBulbSize="6" RgbOrder="RGB order" MasterPropId="" SeparateIds="False" StartLocation="Left" StringType="Traditional" TraditionalColors="Yellow" TraditionalType="Multicolor_string_1_ch" EffectBulbSize="1" Tag="" Name="Unit 01.2" Parm1="32">
+      <shape ShapeName="Bulbs">
+        <point x="-0.4725" y="0.45" />
+        <point x="-0.495" y="0.36" />
+        <point x="-0.4725" y="0.36" />
+        <point x="-0.45" y="0.36" />
+        <point x="-0.5175" y="0.27" />
+        <point x="-0.495" y="0.27" />
+        <point x="-0.4725" y="0.27" />
+        <point x="-0.45" y="0.27" />
+        <point x="-0.4275" y="0.27" />
+        <point x="-0.54" y="0.18" />
+        <point x="-0.5175" y="0.18" />
+        <point x="-0.495" y="0.18" />
+        <point x="-0.4725" y="0.18" />
+        <point x="-0.45" y="0.18" />
+        <point x="-0.4275" y="0.18" />
+        <point x="-0.405" y="0.18" />
+        <point x="-0.54" y="0.09000002" />
+        <point x="-0.5175" y="0.09000002" />
+        <point x="-0.495" y="0.09000002" />
+        <point x="-0.4725" y="0.09000002" />
+        <point x="-0.45" y="0.09000002" />
+        <point x="-0.4275" y="0.09000002" />
+        <point x="-0.405" y="0.09000002" />
+        <point x="-0.5175" y="0" />
+        <point x="-0.495" y="0" />
+        <point x="-0.4725" y="0" />
+        <point x="-0.45" y="0" />
+        <point x="-0.4275" y="0" />
+        <point x="-0.495" y="-0.09000002" />
+        <point x="-0.4725" y="-0.09000002" />
+        <point x="-0.45" y="-0.09000002" />
+        <point x="-0.4725" y="-0.18" />
+      </shape>
+    </PropClass>
+    <PropClass id="8b623497-ed0e-4093-a753-ca174a2118e4" BulbShape="Square" ChannelGrid="Regular,01,3,3,0,Custom" Comment="" CustomBulbColor="FF008040" DeviceType="LOR" DimmingCurveName="None" IndividualChannels="True" MaxChannels="512" Opacity="255" PreviewBulbSize="6" RgbOrder="RGB order" MasterPropId="" SeparateIds="False" StartLocation="Left" StringType="Traditional" TraditionalColors="Custom" TraditionalType="Multicolor_string_1_ch" EffectBulbSize="1" Tag="" Name="Unit 01.3" Parm1="32">
+      <shape ShapeName="Bulbs">
+        <point x="-0.2925" y="0.45" />
+        <point x="-0.315" y="0.36" />
+        <point x="-0.2925" y="0.36" />
+        <point x="-0.27" y="0.36" />
+        <point x="-0.3375" y="0.27" />
+        <point x="-0.315" y="0.27" />
+        <point x="-0.2925" y="0.27" />
+        <point x="-0.27" y="0.27" />
+        <point x="-0.2475" y="0.27" />
+        <point x="-0.36" y="0.18" />
+        <point x="-0.3375" y="0.18" />
+        <point x="-0.315" y="0.18" />
+        <point x="-0.2925" y="0.18" />
+        <point x="-0.27" y="0.18" />
+        <point x="-0.2475" y="0.18" />
+        <point x="-0.225" y="0.18" />
+        <point x="-0.36" y="0.09000002" />
+        <point x="-0.3375" y="0.09000002" />
+        <point x="-0.315" y="0.09000002" />
+        <point x="-0.2925" y="0.09000002" />
+        <point x="-0.27" y="0.09000002" />
+        <point x="-0.2475" y="0.09000002" />
+        <point x="-0.225" y="0.09000002" />
+        <point x="-0.3375" y="0" />
+        <point x="-0.315" y="0" />
+        <point x="-0.2925" y="0" />
+        <point x="-0.27" y="0" />
+        <point x="-0.2475" y="0" />
+        <point x="-0.315" y="-0.09000002" />
+        <point x="-0.2925" y="-0.09000002" />
+        <point x="-0.27" y="-0.09000002" />
+        <point x="-0.2925" y="-0.18" />
+      </shape>
+    </PropClass>
+    <PropClass id="6d81476b-86d2-490d-a691-0e582cd05f86" BulbShape="Square" ChannelGrid="Regular,01,4,4,0,Blue" Comment="" CustomBulbColor="FF0000FF" DeviceType="LOR" DimmingCurveName="None" IndividualChannels="True" MaxChannels="512" Opacity="255" PreviewBulbSize="6" RgbOrder="RGB order" MasterPropId="" SeparateIds="False" StartLocation="Left" StringType="Traditional" TraditionalColors="Blue" TraditionalType="Multicolor_string_1_ch" EffectBulbSize="1" Tag="" Name="Unit 01.4" Parm1="32">
+      <shape ShapeName="Bulbs">
+        <point x="-0.1125" y="0.45" />
+        <point x="-0.135" y="0.36" />
+        <point x="-0.1125" y="0.36" />
+        <point x="-0.09000002" y="0.36" />
+        <point x="-0.1575" y="0.27" />
+        <point x="-0.135" y="0.27" />
+        <point x="-0.1125" y="0.27" />
+        <point x="-0.09000002" y="0.27" />
+        <point x="-0.06749999" y="0.27" />
+        <point x="-0.18" y="0.18" />
+        <point x="-0.1575" y="0.18" />
+        <point x="-0.135" y="0.18" />
+        <point x="-0.1125" y="0.18" />
+        <point x="-0.09000002" y="0.18" />
+        <point x="-0.06749999" y="0.18" />
+        <point x="-0.04500001" y="0.18" />
+        <point x="-0.18" y="0.09000002" />
+        <point x="-0.1575" y="0.09000002" />
+        <point x="-0.135" y="0.09000002" />
+        <point x="-0.1125" y="0.09000002" />
+        <point x="-0.09000002" y="0.09000002" />
+        <point x="-0.06749999" y="0.09000002" />
+        <point x="-0.04500001" y="0.09000002" />
+        <point x="-0.1575" y="0" />
+        <point x="-0.135" y="0" />
+        <point x="-0.1125" y="0" />
+        <point x="-0.09000002" y="0" />
+        <point x="-0.06749999" y="0" />
+        <point x="-0.135" y="-0.09000002" />
+        <point x="-0.1125" y="-0.09000002" />
+        <point x="-0.09000002" y="-0.09000002" />
+        <point x="-0.1125" y="-0.18" />
+      </shape>
+    </PropClass>
+    <PropClass id="07e9c623-1a53-42f2-a610-0d50b149235b" BulbShape="Square" ChannelGrid="Regular,01,5,5,0,Orange" Comment="" CustomBulbColor="FFFF8000" DeviceType="LOR" DimmingCurveName="None" IndividualChannels="True" MaxChannels="512" Opacity="255" PreviewBulbSize="6" RgbOrder="RGB order" MasterPropId="" SeparateIds="False" StartLocation="Left" StringType="Traditional" TraditionalColors="Orange" TraditionalType="Multicolor_string_1_ch" EffectBulbSize="1" Tag="" Name="Unit 01.5" Parm1="32">
+      <shape ShapeName="Bulbs">
+        <point x="0.06750004" y="0.45" />
+        <point x="0.04499996" y="0.36" />
+        <point x="0.06750004" y="0.36" />
+        <point x="0.09000002" y="0.36" />
+        <point x="0.02249998" y="0.27" />
+        <point x="0.04499996" y="0.27" />
+        <point x="0.06750004" y="0.27" />
+        <point x="0.09000002" y="0.27" />
+        <point x="0.1125" y="0.27" />
+        <point x="0" y="0.18" />
+        <point x="0.02249998" y="0.18" />
+        <point x="0.04499996" y="0.18" />
+        <point x="0.06750004" y="0.18" />
+        <point x="0.09000002" y="0.18" />
+        <point x="0.1125" y="0.18" />
+        <point x="0.135" y="0.18" />
+        <point x="0" y="0.09000002" />
+        <point x="0.02249998" y="0.09000002" />
+        <point x="0.04499996" y="0.09000002" />
+        <point x="0.06750004" y="0.09000002" />
+        <point x="0.09000002" y="0.09000002" />
+        <point x="0.1125" y="0.09000002" />
+        <point x="0.135" y="0.09000002" />
+        <point x="0.02249998" y="0" />
+        <point x="0.04499996" y="0" />
+        <point x="0.06750004" y="0" />
+        <point x="0.09000002" y="0" />
+        <point x="0.1125" y="0" />
+        <point x="0.04499996" y="-0.09000002" />
+        <point x="0.06750004" y="-0.09000002" />
+        <point x="0.09000002" y="-0.09000002" />
+        <point x="0.06750004" y="-0.18" />
+      </shape>
+    </PropClass>
+    <PropClass id="9d1c203f-022c-400f-a330-6e3617aad076" BulbShape="Square" ChannelGrid="Regular,01,6,6,0,Purple" Comment="" CustomBulbColor="FF800080" DeviceType="LOR" DimmingCurveName="None" IndividualChannels="True" MaxChannels="512" Opacity="255" PreviewBulbSize="6" RgbOrder="RGB order" MasterPropId="" SeparateIds="False" StartLocation="Left" StringType="Traditional" TraditionalColors="Purple" TraditionalType="Multicolor_string_1_ch" EffectBulbSize="1" Tag="" Name="Unit 01.6" Parm1="32">
+      <shape ShapeName="Bulbs">
+        <point x="0.2475" y="0.45" />
+        <point x="0.225" y="0.36" />
+        <point x="0.2475" y="0.36" />
+        <point x="0.27" y="0.36" />
+        <point x="0.2025" y="0.27" />
+        <point x="0.225" y="0.27" />
+        <point x="0.2475" y="0.27" />
+        <point x="0.27" y="0.27" />
+        <point x="0.2925" y="0.27" />
+        <point x="0.18" y="0.18" />
+        <point x="0.2025" y="0.18" />
+        <point x="0.225" y="0.18" />
+        <point x="0.2475" y="0.18" />
+        <point x="0.27" y="0.18" />
+        <point x="0.2925" y="0.18" />
+        <point x="0.315" y="0.18" />
+        <point x="0.18" y="0.09000002" />
+        <point x="0.2025" y="0.09000002" />
+        <point x="0.225" y="0.09000002" />
+        <point x="0.2475" y="0.09000002" />
+        <point x="0.27" y="0.09000002" />
+        <point x="0.2925" y="0.09000002" />
+        <point x="0.315" y="0.09000002" />
+        <point x="0.2025" y="0" />
+        <point x="0.225" y="0" />
+        <point x="0.2475" y="0" />
+        <point x="0.27" y="0" />
+        <point x="0.2925" y="0" />
+        <point x="0.225" y="-0.09000002" />
+        <point x="0.2475" y="-0.09000002" />
+        <point x="0.27" y="-0.09000002" />
+        <point x="0.2475" y="-0.18" />
+      </shape>
+    </PropClass>
+    <PropClass id="1550cf4a-f3f3-4714-a7a7-ab215ec6dfda" BulbShape="Square" ChannelGrid="Regular,01,7,7,0,Custom" Comment="" CustomBulbColor="FF8080C0" DeviceType="LOR" DimmingCurveName="None" IndividualChannels="True" MaxChannels="512" Opacity="255" PreviewBulbSize="6" RgbOrder="RGB order" MasterPropId="" SeparateIds="False" StartLocation="Left" StringType="Traditional" TraditionalColors="Custom" TraditionalType="Multicolor_string_1_ch" EffectBulbSize="1" Tag="" Name="Unit 01.7" Parm1="32">
+      <shape ShapeName="Bulbs">
+        <point x="0.4275" y="0.45" />
+        <point x="0.405" y="0.36" />
+        <point x="0.4275" y="0.36" />
+        <point x="0.45" y="0.36" />
+        <point x="0.3824999" y="0.27" />
+        <point x="0.405" y="0.27" />
+        <point x="0.4275" y="0.27" />
+        <point x="0.45" y="0.27" />
+        <point x="0.4725" y="0.27" />
+        <point x="0.36" y="0.18" />
+        <point x="0.3824999" y="0.18" />
+        <point x="0.405" y="0.18" />
+        <point x="0.4275" y="0.18" />
+        <point x="0.45" y="0.18" />
+        <point x="0.4725" y="0.18" />
+        <point x="0.4949999" y="0.18" />
+        <point x="0.36" y="0.09000002" />
+        <point x="0.3824999" y="0.09000002" />
+        <point x="0.405" y="0.09000002" />
+        <point x="0.4275" y="0.09000002" />
+        <point x="0.45" y="0.09000002" />
+        <point x="0.4725" y="0.09000002" />
+        <point x="0.4949999" y="0.09000002" />
+        <point x="0.3824999" y="0" />
+        <point x="0.405" y="0" />
+        <point x="0.4275" y="0" />
+        <point x="0.45" y="0" />
+        <point x="0.4725" y="0" />
+        <point x="0.405" y="-0.09000002" />
+        <point x="0.4275" y="-0.09000002" />
+        <point x="0.45" y="-0.09000002" />
+        <point x="0.4275" y="-0.18" />
+      </shape>
+    </PropClass>
+    <PropClass id="0fd710ba-ddd7-44ef-bc5e-cd25f25b91ef" BulbShape="Square" ChannelGrid="Regular,01,8,8,0,Custom" Comment="" CustomBulbColor="FF00FFFF" DeviceType="LOR" DimmingCurveName="None" IndividualChannels="True" MaxChannels="512" Opacity="255" PreviewBulbSize="6" RgbOrder="RGB order" MasterPropId="" SeparateIds="False" StartLocation="Left" StringType="Traditional" TraditionalColors="Custom" TraditionalType="Multicolor_string_1_ch" EffectBulbSize="1" Tag="" Name="Unit 01.8" Parm1="32">
+      <shape ShapeName="Bulbs">
+        <point x="0.6075" y="0.45" />
+        <point x="0.585" y="0.36" />
+        <point x="0.6075" y="0.36" />
+        <point x="0.6300001" y="0.36" />
+        <point x="0.5625" y="0.27" />
+        <point x="0.585" y="0.27" />
+        <point x="0.6075" y="0.27" />
+        <point x="0.6300001" y="0.27" />
+        <point x="0.6525" y="0.27" />
+        <point x="0.54" y="0.18" />
+        <point x="0.5625" y="0.18" />
+        <point x="0.585" y="0.18" />
+        <point x="0.6075" y="0.18" />
+        <point x="0.6300001" y="0.18" />
+        <point x="0.6525" y="0.18" />
+        <point x="0.675" y="0.18" />
+        <point x="0.54" y="0.09000002" />
+        <point x="0.5625" y="0.09000002" />
+        <point x="0.585" y="0.09000002" />
+        <point x="0.6075" y="0.09000002" />
+        <point x="0.6300001" y="0.09000002" />
+        <point x="0.6525" y="0.09000002" />
+        <point x="0.675" y="0.09000002" />
+        <point x="0.5625" y="0" />
+        <point x="0.585" y="0" />
+        <point x="0.6075" y="0" />
+        <point x="0.6300001" y="0" />
+        <point x="0.6525" y="0" />
+        <point x="0.585" y="-0.09000002" />
+        <point x="0.6075" y="-0.09000002" />
+        <point x="0.6300001" y="-0.09000002" />
+        <point x="0.6075" y="-0.18" />
+      </shape>
+    </PropClass>
+  </PreviewClass>
+  <BeatChannels MaxDisplayedRows="10" />
+  <loopLevels>
+    <loopLevel>
+      <effect startCentisecond="540" endCentisecond="700" intensity="100" settings="2|0" />
+      <effect startCentisecond="760" endCentisecond="920" intensity="100" settings="2|0" />
+      <effect startCentisecond="950" endCentisecond="1030" intensity="100" settings="2|0" />
+      <effect startCentisecond="1040" endCentisecond="1180" intensity="100" settings="2|0" />
+      <effect startCentisecond="1200" endCentisecond="1240" intensity="100" settings="2|0" />
+      <effect startCentisecond="1250" endCentisecond="1390" intensity="100" settings="2|0" />
+      <effect startCentisecond="1410" endCentisecond="1500" intensity="100" settings="3|0" />
+      <effect startCentisecond="1520" endCentisecond="1590" intensity="100" settings="3|0" />
+    </loopLevel>
+  </loopLevels>
+  <Subsequences />
+  <SequenceProps>
+    <SeqProp id="93543341-75cd-4cff-ae3e-751587ef4a45" name="Unit 01.1" EnablePixelChannels="0" OverlayMotionRows="0">
+      <channel row="0" col="0" color="0">
+        <effect startCentisecond="0" endCentisecond="100" startIntensity="0" endIntensity="100" settings="INTENSITY" />
+        <effect startCentisecond="100" endCentisecond="430" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="430" endCentisecond="530" startIntensity="100" endIntensity="0" settings="INTENSITY" />
+        <effect startCentisecond="540" endCentisecond="580" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="880" endCentisecond="920" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="950" endCentisecond="960" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1040" endCentisecond="1050" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1200" endCentisecond="1220" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1250" endCentisecond="1390" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1410" endCentisecond="1500" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1520" endCentisecond="1530" intensity="100" settings="INTENSITY" />
+      </channel>
+    </SeqProp>
+    <SeqProp id="2e42eb9a-9444-494d-a5ca-c16b3b1bcc43" name="Unit 01.2" EnablePixelChannels="0" OverlayMotionRows="0">
+      <channel row="0" col="0" color="0">
+        <effect startCentisecond="20" endCentisecond="120" startIntensity="0" endIntensity="100" settings="INTENSITY" />
+        <effect startCentisecond="120" endCentisecond="420" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="420" endCentisecond="510" startIntensity="100" endIntensity="0" settings="INTENSITY" />
+        <effect startCentisecond="560" endCentisecond="600" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="860" endCentisecond="900" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="960" endCentisecond="970" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1050" endCentisecond="1060" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1170" endCentisecond="1180" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1200" endCentisecond="1220" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1260" endCentisecond="1390" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1420" endCentisecond="1490" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1530" endCentisecond="1540" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1580" endCentisecond="1590" intensity="100" settings="INTENSITY" />
+      </channel>
+    </SeqProp>
+    <SeqProp id="8b623497-ed0e-4093-a753-ca174a2118e4" name="Unit 01.3" EnablePixelChannels="0" OverlayMotionRows="0">
+      <channel row="0" col="0" color="0">
+        <effect startCentisecond="40" endCentisecond="140" startIntensity="0" endIntensity="100" settings="INTENSITY" />
+        <effect startCentisecond="140" endCentisecond="400" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="400" endCentisecond="490" startIntensity="100" endIntensity="0" settings="INTENSITY" />
+        <effect startCentisecond="580" endCentisecond="620" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="840" endCentisecond="880" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="970" endCentisecond="980" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1060" endCentisecond="1070" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1160" endCentisecond="1170" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1200" endCentisecond="1220" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1270" endCentisecond="1380" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1430" endCentisecond="1480" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1540" endCentisecond="1550" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1570" endCentisecond="1580" intensity="100" settings="INTENSITY" />
+      </channel>
+    </SeqProp>
+    <SeqProp id="6d81476b-86d2-490d-a691-0e582cd05f86" name="Unit 01.4" EnablePixelChannels="0" OverlayMotionRows="0">
+      <channel row="0" col="0" color="0">
+        <effect startCentisecond="60" endCentisecond="160" startIntensity="0" endIntensity="100" settings="INTENSITY" />
+        <effect startCentisecond="160" endCentisecond="380" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="380" endCentisecond="480" startIntensity="100" endIntensity="0" settings="INTENSITY" />
+        <effect startCentisecond="600" endCentisecond="640" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="820" endCentisecond="860" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="980" endCentisecond="990" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1070" endCentisecond="1080" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1150" endCentisecond="1160" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1200" endCentisecond="1220" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1280" endCentisecond="1370" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1440" endCentisecond="1470" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1550" endCentisecond="1570" intensity="100" settings="INTENSITY" />
+      </channel>
+    </SeqProp>
+    <SeqProp id="07e9c623-1a53-42f2-a610-0d50b149235b" name="Unit 01.5" EnablePixelChannels="0" OverlayMotionRows="0">
+      <channel row="0" col="0" color="0">
+        <effect startCentisecond="80" endCentisecond="180" startIntensity="0" endIntensity="100" settings="INTENSITY" />
+        <effect startCentisecond="180" endCentisecond="350" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="350" endCentisecond="460" startIntensity="100" endIntensity="0" settings="INTENSITY" />
+        <effect startCentisecond="620" endCentisecond="660" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="800" endCentisecond="840" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="990" endCentisecond="1000" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1080" endCentisecond="1090" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1140" endCentisecond="1150" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1200" endCentisecond="1220" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1290" endCentisecond="1360" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1440" endCentisecond="1470" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1550" endCentisecond="1570" intensity="100" settings="INTENSITY" />
+      </channel>
+    </SeqProp>
+    <SeqProp id="9d1c203f-022c-400f-a330-6e3617aad076" name="Unit 01.6" EnablePixelChannels="0" OverlayMotionRows="0">
+      <channel row="0" col="0" color="0">
+        <effect startCentisecond="100" endCentisecond="200" startIntensity="0" endIntensity="100" settings="INTENSITY" />
+        <effect startCentisecond="200" endCentisecond="330" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="330" endCentisecond="440" startIntensity="100" endIntensity="0" settings="INTENSITY" />
+        <effect startCentisecond="640" endCentisecond="680" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="780" endCentisecond="820" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1000" endCentisecond="1010" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1090" endCentisecond="1100" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1130" endCentisecond="1140" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1200" endCentisecond="1220" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1300" endCentisecond="1350" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1430" endCentisecond="1480" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1540" endCentisecond="1550" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1570" endCentisecond="1580" intensity="100" settings="INTENSITY" />
+      </channel>
+    </SeqProp>
+    <SeqProp id="1550cf4a-f3f3-4714-a7a7-ab215ec6dfda" name="Unit 01.7" EnablePixelChannels="0" OverlayMotionRows="0">
+      <channel row="0" col="0" color="0">
+        <effect startCentisecond="120" endCentisecond="220" startIntensity="0" endIntensity="100" settings="INTENSITY" />
+        <effect startCentisecond="220" endCentisecond="320" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="320" endCentisecond="420" startIntensity="100" endIntensity="0" settings="INTENSITY" />
+        <effect startCentisecond="660" endCentisecond="700" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="760" endCentisecond="800" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1010" endCentisecond="1020" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1100" endCentisecond="1110" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1120" endCentisecond="1130" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1200" endCentisecond="1220" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1310" endCentisecond="1340" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1420" endCentisecond="1490" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1530" endCentisecond="1540" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1580" endCentisecond="1590" intensity="100" settings="INTENSITY" />
+      </channel>
+    </SeqProp>
+    <SeqProp id="0fd710ba-ddd7-44ef-bc5e-cd25f25b91ef" name="Unit 01.8" EnablePixelChannels="0" OverlayMotionRows="0">
+      <channel row="0" col="0" color="0">
+        <effect startCentisecond="140" endCentisecond="240" startIntensity="0" endIntensity="100" settings="INTENSITY" />
+        <effect startCentisecond="240" endCentisecond="300" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="300" endCentisecond="400" startIntensity="100" endIntensity="0" settings="INTENSITY" />
+        <effect startCentisecond="680" endCentisecond="780" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="900" endCentisecond="920" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1020" endCentisecond="1030" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1110" endCentisecond="1120" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1200" endCentisecond="1220" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1320" endCentisecond="1330" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1410" endCentisecond="1500" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1520" endCentisecond="1530" intensity="100" settings="INTENSITY" />
+      </channel>
+    </SeqProp>
+  </SequenceProps>
+  <ArchivedProps />
+  <RgbAggregates />
+  <TimingGrids>
+    <TimingGridFree name="Freeform 1">
+      <timing centisecond="0" />
+      <timing centisecond="10" />
+      <timing centisecond="20" />
+      <timing centisecond="30" />
+      <timing centisecond="40" />
+      <timing centisecond="50" />
+      <timing centisecond="60" />
+      <timing centisecond="70" />
+      <timing centisecond="80" />
+      <timing centisecond="90" />
+      <timing centisecond="100" />
+      <timing centisecond="110" />
+      <timing centisecond="120" />
+      <timing centisecond="130" />
+      <timing centisecond="140" />
+      <timing centisecond="150" />
+      <timing centisecond="160" />
+      <timing centisecond="170" />
+      <timing centisecond="180" />
+      <timing centisecond="190" />
+      <timing centisecond="200" />
+      <timing centisecond="210" />
+      <timing centisecond="220" />
+      <timing centisecond="230" />
+      <timing centisecond="240" />
+      <timing centisecond="250" />
+      <timing centisecond="260" />
+      <timing centisecond="270" />
+      <timing centisecond="280" />
+      <timing centisecond="290" />
+      <timing centisecond="300" />
+      <timing centisecond="310" />
+      <timing centisecond="320" />
+      <timing centisecond="330" />
+      <timing centisecond="340" />
+      <timing centisecond="350" />
+      <timing centisecond="360" />
+      <timing centisecond="370" />
+      <timing centisecond="380" />
+      <timing centisecond="390" />
+      <timing centisecond="400" />
+      <timing centisecond="410" />
+      <timing centisecond="420" />
+      <timing centisecond="430" />
+      <timing centisecond="440" />
+      <timing centisecond="450" />
+      <timing centisecond="460" />
+      <timing centisecond="470" />
+      <timing centisecond="480" />
+      <timing centisecond="490" />
+      <timing centisecond="500" />
+      <timing centisecond="510" />
+      <timing centisecond="520" />
+      <timing centisecond="530" />
+      <timing centisecond="540" />
+      <timing centisecond="550" />
+      <timing centisecond="560" />
+      <timing centisecond="570" />
+      <timing centisecond="580" />
+      <timing centisecond="590" />
+      <timing centisecond="600" />
+      <timing centisecond="610" />
+      <timing centisecond="620" />
+      <timing centisecond="630" />
+      <timing centisecond="640" />
+      <timing centisecond="650" />
+      <timing centisecond="660" />
+      <timing centisecond="670" />
+      <timing centisecond="680" />
+      <timing centisecond="690" />
+      <timing centisecond="700" />
+      <timing centisecond="710" />
+      <timing centisecond="720" />
+      <timing centisecond="730" />
+      <timing centisecond="740" />
+      <timing centisecond="750" />
+      <timing centisecond="760" />
+      <timing centisecond="770" />
+      <timing centisecond="780" />
+      <timing centisecond="790" />
+      <timing centisecond="800" />
+      <timing centisecond="810" />
+      <timing centisecond="820" />
+      <timing centisecond="830" />
+      <timing centisecond="840" />
+      <timing centisecond="850" />
+      <timing centisecond="860" />
+      <timing centisecond="870" />
+      <timing centisecond="880" />
+      <timing centisecond="890" />
+      <timing centisecond="900" />
+      <timing centisecond="910" />
+      <timing centisecond="920" />
+      <timing centisecond="930" />
+      <timing centisecond="940" />
+      <timing centisecond="950" />
+      <timing centisecond="960" />
+      <timing centisecond="970" />
+      <timing centisecond="980" />
+      <timing centisecond="990" />
+      <timing centisecond="1000" />
+      <timing centisecond="1010" />
+      <timing centisecond="1020" />
+      <timing centisecond="1030" />
+      <timing centisecond="1040" />
+      <timing centisecond="1050" />
+      <timing centisecond="1060" />
+      <timing centisecond="1070" />
+      <timing centisecond="1080" />
+      <timing centisecond="1090" />
+      <timing centisecond="1100" />
+      <timing centisecond="1110" />
+      <timing centisecond="1120" />
+      <timing centisecond="1130" />
+      <timing centisecond="1140" />
+      <timing centisecond="1150" />
+      <timing centisecond="1160" />
+      <timing centisecond="1170" />
+      <timing centisecond="1180" />
+      <timing centisecond="1190" />
+      <timing centisecond="1200" />
+      <timing centisecond="1210" />
+      <timing centisecond="1220" />
+      <timing centisecond="1230" />
+      <timing centisecond="1240" />
+      <timing centisecond="1250" />
+      <timing centisecond="1260" />
+      <timing centisecond="1270" />
+      <timing centisecond="1280" />
+      <timing centisecond="1290" />
+      <timing centisecond="1300" />
+      <timing centisecond="1310" />
+      <timing centisecond="1320" />
+      <timing centisecond="1330" />
+      <timing centisecond="1340" />
+      <timing centisecond="1350" />
+      <timing centisecond="1360" />
+      <timing centisecond="1370" />
+      <timing centisecond="1380" />
+      <timing centisecond="1390" />
+      <timing centisecond="1400" />
+      <timing centisecond="1410" />
+      <timing centisecond="1420" />
+      <timing centisecond="1430" />
+      <timing centisecond="1440" />
+      <timing centisecond="1450" />
+      <timing centisecond="1460" />
+      <timing centisecond="1470" />
+      <timing centisecond="1480" />
+      <timing centisecond="1490" />
+      <timing centisecond="1500" />
+      <timing centisecond="1510" />
+      <timing centisecond="1520" />
+      <timing centisecond="1530" />
+      <timing centisecond="1540" />
+      <timing centisecond="1550" />
+      <timing centisecond="1560" />
+      <timing centisecond="1570" />
+      <timing centisecond="1580" />
+      <timing centisecond="1590" />
+    </TimingGridFree>
+  </TimingGrids>
+  <BeatView />
+  <PropViews>
+    <PropView name="Show All Items" verson="2">
+      <ViewMember id="93543341-75cd-4cff-ae3e-751587ef4a45" category="Item_Summary" />
+      <ViewMember id="2e42eb9a-9444-494d-a5ca-c16b3b1bcc43" category="Item_Summary" />
+      <ViewMember id="8b623497-ed0e-4093-a753-ca174a2118e4" category="Item_Summary" />
+      <ViewMember id="6d81476b-86d2-490d-a691-0e582cd05f86" category="Item_Summary" />
+      <ViewMember id="07e9c623-1a53-42f2-a610-0d50b149235b" category="Item_Summary" />
+      <ViewMember id="9d1c203f-022c-400f-a330-6e3617aad076" category="Item_Summary" />
+      <ViewMember id="1550cf4a-f3f3-4714-a7a7-ab215ec6dfda" category="Item_Summary" />
+      <ViewMember id="0fd710ba-ddd7-44ef-bc5e-cd25f25b91ef" category="Item_Summary" />
+    </PropView>
+  </PropViews>
+  <MotionPaks />
+  <pictures />
+</sequence>

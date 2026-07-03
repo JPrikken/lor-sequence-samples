@@ -1,0 +1,570 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<sequence saveFileVersion="15" id="416cdc0a-edc7-403c-83f2-bc1473ffa662" totalCentiseconds="1700" WaveHeight="0" TimingGridIdx="0" DragEventsWithTimings="True" DefaultMotionEffectRows="1" ChaseClearFirst="True" ChaseSameRowType="True" ChaseType="0" author="Dan Baldwin" createdAt="11/9/2004 6:27:20 PM" NameAreaWidth="160" ZoomWidth="15" ZoomHeight="20" GridView="Show All Items" StartColor="FFFF0000" EndColor="FF00FF00">
+  <PreviewClass id="51e850c7-c143-4332-a911-b98c8ce6057f" BackgroundFile="" Brightness="20" Revision="3" Name="Imported from LOR_LOOP_SAMPLE.loredit on 5/7/2020">
+    <PropClass id="762a9673-a52e-4375-a678-530ca3b35136" BulbShape="Square" ChannelGrid="Regular,01,1,1,0,Red" Comment="" CustomBulbColor="FFFF0000" DeviceType="LOR" DimmingCurveName="None" IndividualChannels="True" MaxChannels="512" Opacity="255" PreviewBulbSize="5" RgbOrder="RGB order" MasterPropId="" SeparateIds="False" StartLocation="Left" StringType="Traditional" TraditionalColors="Red" TraditionalType="Multicolor_string_1_ch" EffectBulbSize="1" Tag="" Name="Snowman1" Parm1="87">
+      <shape ShapeName="Bulbs">
+        <point x="-0.666" y="0.765" />
+        <point x="-0.648" y="0.765" />
+        <point x="-0.63" y="0.765" />
+        <point x="-0.612" y="0.765" />
+        <point x="-0.594" y="0.765" />
+        <point x="-0.666" y="0.72" />
+        <point x="-0.594" y="0.72" />
+        <point x="-0.666" y="0.675" />
+        <point x="-0.594" y="0.675" />
+        <point x="-0.666" y="0.63" />
+        <point x="-0.594" y="0.63" />
+        <point x="-0.666" y="0.585" />
+        <point x="-0.594" y="0.585" />
+        <point x="-0.702" y="0.54" />
+        <point x="-0.684" y="0.54" />
+        <point x="-0.666" y="0.54" />
+        <point x="-0.648" y="0.54" />
+        <point x="-0.63" y="0.54" />
+        <point x="-0.612" y="0.54" />
+        <point x="-0.594" y="0.54" />
+        <point x="-0.576" y="0.54" />
+        <point x="-0.558" y="0.54" />
+        <point x="-0.666" y="0.495" />
+        <point x="-0.594" y="0.495" />
+        <point x="-0.684" y="0.45" />
+        <point x="-0.576" y="0.45" />
+        <point x="-0.684" y="0.405" />
+        <point x="-0.576" y="0.405" />
+        <point x="-0.666" y="0.36" />
+        <point x="-0.594" y="0.36" />
+        <point x="-0.648" y="0.315" />
+        <point x="-0.63" y="0.315" />
+        <point x="-0.612" y="0.315" />
+        <point x="-0.666" y="0.27" />
+        <point x="-0.594" y="0.27" />
+        <point x="-0.684" y="0.225" />
+        <point x="-0.576" y="0.225" />
+        <point x="-0.702" y="0.18" />
+        <point x="-0.558" y="0.18" />
+        <point x="-0.72" y="0.135" />
+        <point x="-0.54" y="0.135" />
+        <point x="-0.72" y="0.09000002" />
+        <point x="-0.54" y="0.09000002" />
+        <point x="-0.72" y="0.04500001" />
+        <point x="-0.54" y="0.04500001" />
+        <point x="-0.72" y="0" />
+        <point x="-0.54" y="0" />
+        <point x="-0.702" y="-0.04499996" />
+        <point x="-0.558" y="-0.04499996" />
+        <point x="-0.684" y="-0.09000002" />
+        <point x="-0.576" y="-0.09000002" />
+        <point x="-0.666" y="-0.135" />
+        <point x="-0.648" y="-0.135" />
+        <point x="-0.63" y="-0.135" />
+        <point x="-0.612" y="-0.135" />
+        <point x="-0.594" y="-0.135" />
+        <point x="-0.684" y="-0.18" />
+        <point x="-0.576" y="-0.18" />
+        <point x="-0.702" y="-0.225" />
+        <point x="-0.558" y="-0.225" />
+        <point x="-0.72" y="-0.27" />
+        <point x="-0.54" y="-0.27" />
+        <point x="-0.738" y="-0.315" />
+        <point x="-0.522" y="-0.315" />
+        <point x="-0.756" y="-0.36" />
+        <point x="-0.504" y="-0.36" />
+        <point x="-0.756" y="-0.405" />
+        <point x="-0.504" y="-0.405" />
+        <point x="-0.756" y="-0.45" />
+        <point x="-0.504" y="-0.45" />
+        <point x="-0.756" y="-0.4949999" />
+        <point x="-0.504" y="-0.4949999" />
+        <point x="-0.756" y="-0.54" />
+        <point x="-0.504" y="-0.54" />
+        <point x="-0.738" y="-0.585" />
+        <point x="-0.522" y="-0.585" />
+        <point x="-0.72" y="-0.6300001" />
+        <point x="-0.54" y="-0.6300001" />
+        <point x="-0.702" y="-0.675" />
+        <point x="-0.558" y="-0.675" />
+        <point x="-0.684" y="-0.7199999" />
+        <point x="-0.666" y="-0.7199999" />
+        <point x="-0.648" y="-0.7199999" />
+        <point x="-0.63" y="-0.7199999" />
+        <point x="-0.612" y="-0.7199999" />
+        <point x="-0.594" y="-0.7199999" />
+        <point x="-0.576" y="-0.7199999" />
+      </shape>
+    </PropClass>
+    <PropClass id="8667ebf5-ba20-4ab8-8b4c-39012a56e579" BulbShape="Square" ChannelGrid="Regular,01,4,4,0,Yellow" Comment="" CustomBulbColor="FFFFFF00" DeviceType="LOR" DimmingCurveName="None" IndividualChannels="True" MaxChannels="512" Opacity="255" PreviewBulbSize="5" RgbOrder="RGB order" MasterPropId="" SeparateIds="False" StartLocation="Left" StringType="Traditional" TraditionalColors="Yellow" TraditionalType="Multicolor_string_1_ch" EffectBulbSize="1" Tag="" Name="Snowman2" Parm1="87">
+      <shape ShapeName="Bulbs">
+        <point x="0.342" y="0.765" />
+        <point x="0.36" y="0.765" />
+        <point x="0.378" y="0.765" />
+        <point x="0.396" y="0.765" />
+        <point x="0.414" y="0.765" />
+        <point x="0.342" y="0.72" />
+        <point x="0.414" y="0.72" />
+        <point x="0.342" y="0.675" />
+        <point x="0.414" y="0.675" />
+        <point x="0.342" y="0.63" />
+        <point x="0.414" y="0.63" />
+        <point x="0.342" y="0.585" />
+        <point x="0.414" y="0.585" />
+        <point x="0.306" y="0.54" />
+        <point x="0.324" y="0.54" />
+        <point x="0.342" y="0.54" />
+        <point x="0.36" y="0.54" />
+        <point x="0.378" y="0.54" />
+        <point x="0.396" y="0.54" />
+        <point x="0.414" y="0.54" />
+        <point x="0.432" y="0.54" />
+        <point x="0.45" y="0.54" />
+        <point x="0.342" y="0.495" />
+        <point x="0.414" y="0.495" />
+        <point x="0.324" y="0.45" />
+        <point x="0.432" y="0.45" />
+        <point x="0.324" y="0.405" />
+        <point x="0.432" y="0.405" />
+        <point x="0.342" y="0.36" />
+        <point x="0.414" y="0.36" />
+        <point x="0.36" y="0.315" />
+        <point x="0.378" y="0.315" />
+        <point x="0.396" y="0.315" />
+        <point x="0.342" y="0.27" />
+        <point x="0.414" y="0.27" />
+        <point x="0.324" y="0.225" />
+        <point x="0.432" y="0.225" />
+        <point x="0.306" y="0.18" />
+        <point x="0.45" y="0.18" />
+        <point x="0.288" y="0.135" />
+        <point x="0.468" y="0.135" />
+        <point x="0.288" y="0.09000002" />
+        <point x="0.468" y="0.09000002" />
+        <point x="0.288" y="0.04500001" />
+        <point x="0.468" y="0.04500001" />
+        <point x="0.288" y="0" />
+        <point x="0.468" y="0" />
+        <point x="0.306" y="-0.04499996" />
+        <point x="0.45" y="-0.04499996" />
+        <point x="0.324" y="-0.09000002" />
+        <point x="0.432" y="-0.09000002" />
+        <point x="0.342" y="-0.135" />
+        <point x="0.36" y="-0.135" />
+        <point x="0.378" y="-0.135" />
+        <point x="0.396" y="-0.135" />
+        <point x="0.414" y="-0.135" />
+        <point x="0.324" y="-0.18" />
+        <point x="0.432" y="-0.18" />
+        <point x="0.306" y="-0.225" />
+        <point x="0.45" y="-0.225" />
+        <point x="0.288" y="-0.27" />
+        <point x="0.468" y="-0.27" />
+        <point x="0.27" y="-0.315" />
+        <point x="0.4859999" y="-0.315" />
+        <point x="0.252" y="-0.36" />
+        <point x="0.5039999" y="-0.36" />
+        <point x="0.252" y="-0.405" />
+        <point x="0.5039999" y="-0.405" />
+        <point x="0.252" y="-0.45" />
+        <point x="0.5039999" y="-0.45" />
+        <point x="0.252" y="-0.4949999" />
+        <point x="0.5039999" y="-0.4949999" />
+        <point x="0.252" y="-0.54" />
+        <point x="0.5039999" y="-0.54" />
+        <point x="0.27" y="-0.585" />
+        <point x="0.4859999" y="-0.585" />
+        <point x="0.288" y="-0.6300001" />
+        <point x="0.468" y="-0.6300001" />
+        <point x="0.306" y="-0.675" />
+        <point x="0.45" y="-0.675" />
+        <point x="0.324" y="-0.7199999" />
+        <point x="0.342" y="-0.7199999" />
+        <point x="0.36" y="-0.7199999" />
+        <point x="0.378" y="-0.7199999" />
+        <point x="0.396" y="-0.7199999" />
+        <point x="0.414" y="-0.7199999" />
+        <point x="0.432" y="-0.7199999" />
+      </shape>
+    </PropClass>
+    <PropClass id="71ab952e-5e75-41ab-930d-edd8aa92a4b2" BulbShape="Square" ChannelGrid="Regular,01,7,7,0,Custom" Comment="" CustomBulbColor="FFFFFF80" DeviceType="LOR" DimmingCurveName="None" IndividualChannels="True" MaxChannels="512" Opacity="255" PreviewBulbSize="5" RgbOrder="RGB order" MasterPropId="" SeparateIds="False" StartLocation="Left" StringType="Traditional" TraditionalColors="Custom" TraditionalType="Multicolor_string_1_ch" EffectBulbSize="1" Tag="" Name="Snow Ball 2" Parm1="12">
+      <shape ShapeName="Bulbs">
+        <point x="-0.144" y="0.495" />
+        <point x="-0.126" y="0.495" />
+        <point x="-0.162" y="0.45" />
+        <point x="-0.144" y="0.45" />
+        <point x="-0.126" y="0.45" />
+        <point x="-0.108" y="0.45" />
+        <point x="-0.162" y="0.405" />
+        <point x="-0.144" y="0.405" />
+        <point x="-0.126" y="0.405" />
+        <point x="-0.108" y="0.405" />
+        <point x="-0.144" y="0.36" />
+        <point x="-0.126" y="0.36" />
+      </shape>
+    </PropClass>
+    <PropClass id="8039dd09-8206-419d-93da-31fe52ee33ef" BulbShape="Square" ChannelGrid="Regular,01,5,5,0,Custom" Comment="" CustomBulbColor="FFFFFF80" DeviceType="LOR" DimmingCurveName="None" IndividualChannels="True" MaxChannels="512" Opacity="255" PreviewBulbSize="5" RgbOrder="RGB order" MasterPropId="" SeparateIds="False" StartLocation="Left" StringType="Traditional" TraditionalColors="Custom" TraditionalType="Multicolor_string_1_ch" EffectBulbSize="1" Tag="" Name="SM2 Splat" Parm1="34">
+      <shape ShapeName="Bulbs">
+        <point x="0.162" y="0.495" />
+        <point x="0.18" y="0.45" />
+        <point x="0.198" y="0.405" />
+        <point x="0.162" y="0.36" />
+        <point x="0.216" y="0.36" />
+        <point x="0.18" y="0.315" />
+        <point x="0.234" y="0.315" />
+        <point x="0.198" y="0.27" />
+        <point x="0.252" y="0.27" />
+        <point x="0.234" y="0.225" />
+        <point x="0.252" y="0.225" />
+        <point x="0.27" y="0.225" />
+        <point x="0.108" y="0.18" />
+        <point x="0.126" y="0.18" />
+        <point x="0.144" y="0.18" />
+        <point x="0.162" y="0.18" />
+        <point x="0.18" y="0.18" />
+        <point x="0.198" y="0.18" />
+        <point x="0.216" y="0.18" />
+        <point x="0.234" y="0.18" />
+        <point x="0.252" y="0.18" />
+        <point x="0.27" y="0.18" />
+        <point x="0.234" y="0.135" />
+        <point x="0.252" y="0.135" />
+        <point x="0.27" y="0.135" />
+        <point x="0.198" y="0.09000002" />
+        <point x="0.252" y="0.09000002" />
+        <point x="0.18" y="0.04500001" />
+        <point x="0.234" y="0.04500001" />
+        <point x="0.162" y="0" />
+        <point x="0.216" y="0" />
+        <point x="0.198" y="-0.04499996" />
+        <point x="0.18" y="-0.09000002" />
+        <point x="0.162" y="-0.135" />
+      </shape>
+    </PropClass>
+    <PropClass id="ef4837e2-d68d-4c3a-8e7f-74b99ad9a840" BulbShape="Square" ChannelGrid="Regular,01,2,2,0,Custom" Comment="" CustomBulbColor="FF950000" DeviceType="LOR" DimmingCurveName="None" IndividualChannels="True" MaxChannels="512" Opacity="255" PreviewBulbSize="5" RgbOrder="RGB order" MasterPropId="" SeparateIds="False" StartLocation="Left" StringType="Traditional" TraditionalColors="Custom" TraditionalType="Multicolor_string_1_ch" EffectBulbSize="1" Tag="" Name="SM1 Arm 1" Parm1="17">
+      <shape ShapeName="Bulbs">
+        <point x="-0.522" y="0.405" />
+        <point x="-0.504" y="0.405" />
+        <point x="-0.486" y="0.405" />
+        <point x="-0.54" y="0.36" />
+        <point x="-0.486" y="0.36" />
+        <point x="-0.558" y="0.315" />
+        <point x="-0.504" y="0.315" />
+        <point x="-0.576" y="0.27" />
+        <point x="-0.522" y="0.27" />
+        <point x="-0.594" y="0.225" />
+        <point x="-0.54" y="0.225" />
+        <point x="-0.612" y="0.18" />
+        <point x="-0.63" y="0.135" />
+        <point x="-0.576" y="0.135" />
+        <point x="-0.63" y="0.09000002" />
+        <point x="-0.594" y="0.09000002" />
+        <point x="-0.612" y="0.04500001" />
+      </shape>
+    </PropClass>
+    <PropClass id="38f06b0c-f9b5-4780-abaf-511151a5500b" BulbShape="Square" ChannelGrid="Regular,01,6,6,0,Custom" Comment="" CustomBulbColor="FFFFFF80" DeviceType="LOR" DimmingCurveName="None" IndividualChannels="True" MaxChannels="512" Opacity="255" PreviewBulbSize="5" RgbOrder="RGB order" MasterPropId="" SeparateIds="False" StartLocation="Left" StringType="Traditional" TraditionalColors="Custom" TraditionalType="Multicolor_string_1_ch" EffectBulbSize="1" Tag="" Name="Snow Ball 1" Parm1="12">
+      <shape ShapeName="Bulbs">
+        <point x="-0.342" y="0.36" />
+        <point x="-0.324" y="0.36" />
+        <point x="-0.36" y="0.315" />
+        <point x="-0.342" y="0.315" />
+        <point x="-0.324" y="0.315" />
+        <point x="-0.306" y="0.315" />
+        <point x="-0.36" y="0.27" />
+        <point x="-0.342" y="0.27" />
+        <point x="-0.324" y="0.27" />
+        <point x="-0.306" y="0.27" />
+        <point x="-0.342" y="0.225" />
+        <point x="-0.324" y="0.225" />
+      </shape>
+    </PropClass>
+    <PropClass id="18d6bf52-32f2-4bad-85f6-74aa53d9e987" BulbShape="Square" ChannelGrid="Regular,01,8,8,0,Custom" Comment="" CustomBulbColor="FFFFFF80" DeviceType="LOR" DimmingCurveName="None" IndividualChannels="True" MaxChannels="512" Opacity="255" PreviewBulbSize="5" RgbOrder="RGB order" MasterPropId="" SeparateIds="False" StartLocation="Left" StringType="Traditional" TraditionalColors="Custom" TraditionalType="Multicolor_string_1_ch" EffectBulbSize="1" Tag="" Name="Snow Ball 3" Parm1="12">
+      <shape ShapeName="Bulbs">
+        <point x="0.05399995" y="0.36" />
+        <point x="0.07200003" y="0.36" />
+        <point x="0.03599996" y="0.315" />
+        <point x="0.05399995" y="0.315" />
+        <point x="0.07200003" y="0.315" />
+        <point x="0.09000002" y="0.315" />
+        <point x="0.03599996" y="0.27" />
+        <point x="0.05399995" y="0.27" />
+        <point x="0.07200003" y="0.27" />
+        <point x="0.09000002" y="0.27" />
+        <point x="0.05399995" y="0.225" />
+        <point x="0.07200003" y="0.225" />
+      </shape>
+    </PropClass>
+    <PropClass id="86f31be4-9bd7-4e08-b40e-b9d949f72895" BulbShape="Square" ChannelGrid="Regular,01,3,3,0,Custom" Comment="" CustomBulbColor="FFFF5151" DeviceType="LOR" DimmingCurveName="None" IndividualChannels="True" MaxChannels="512" Opacity="255" PreviewBulbSize="5" RgbOrder="RGB order" MasterPropId="" SeparateIds="False" StartLocation="Left" StringType="Traditional" TraditionalColors="Custom" TraditionalType="Multicolor_string_1_ch" EffectBulbSize="1" Tag="" Name="SM1 Arm 2" Parm1="17">
+      <shape ShapeName="Bulbs">
+        <point x="-0.612" y="0.135" />
+        <point x="-0.594" y="0.135" />
+        <point x="-0.558" y="0.135" />
+        <point x="-0.522" y="0.135" />
+        <point x="-0.504" y="0.135" />
+        <point x="-0.486" y="0.135" />
+        <point x="-0.468" y="0.135" />
+        <point x="-0.612" y="0.09000002" />
+        <point x="-0.45" y="0.09000002" />
+        <point x="-0.63" y="0.04500001" />
+        <point x="-0.594" y="0.04500001" />
+        <point x="-0.576" y="0.04500001" />
+        <point x="-0.558" y="0.04500001" />
+        <point x="-0.522" y="0.04500001" />
+        <point x="-0.504" y="0.04500001" />
+        <point x="-0.486" y="0.04500001" />
+        <point x="-0.468" y="0.04500001" />
+      </shape>
+    </PropClass>
+  </PreviewClass>
+  <BeatChannels MaxDisplayedRows="10" />
+  <loopLevels>
+    <loopLevel>
+      <effect startCentisecond="400" endCentisecond="600" intensity="100" settings="10|35" />
+      <effect startCentisecond="1000" endCentisecond="1090" intensity="100" settings="10|26" />
+    </loopLevel>
+    <loopLevel>
+      <effect startCentisecond="400" endCentisecond="930" intensity="100" settings="2|0" />
+    </loopLevel>
+  </loopLevels>
+  <Subsequences />
+  <SequenceProps>
+    <SeqProp id="762a9673-a52e-4375-a678-530ca3b35136" name="Snowman1" EnablePixelChannels="0" OverlayMotionRows="0">
+      <channel row="0" col="0" color="0">
+        <effect startCentisecond="0" endCentisecond="200" startIntensity="0" endIntensity="100" settings="INTENSITY" />
+        <effect startCentisecond="200" endCentisecond="1200" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1200" endCentisecond="1690" startIntensity="100" endIntensity="2" settings="INTENSITY" />
+        <effect startCentisecond="1690" endCentisecond="1700" intensity="2" settings="INTENSITY" />
+      </channel>
+    </SeqProp>
+    <SeqProp id="8667ebf5-ba20-4ab8-8b4c-39012a56e579" name="Snowman2" EnablePixelChannels="0" OverlayMotionRows="0">
+      <channel row="0" col="0" color="0">
+        <effect startCentisecond="200" endCentisecond="400" startIntensity="0" endIntensity="100" settings="INTENSITY" />
+        <effect startCentisecond="400" endCentisecond="1200" intensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1200" endCentisecond="1690" startIntensity="100" endIntensity="2" settings="INTENSITY" />
+        <effect startCentisecond="1690" endCentisecond="1700" intensity="2" settings="INTENSITY" />
+      </channel>
+    </SeqProp>
+    <SeqProp id="71ab952e-5e75-41ab-930d-edd8aa92a4b2" name="Snow Ball 2" EnablePixelChannels="0" OverlayMotionRows="0">
+      <channel row="0" col="0" color="0">
+        <effect startCentisecond="640" endCentisecond="670" startIntensity="0" endIntensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1020" endCentisecond="1050" startIntensity="0" endIntensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1060" endCentisecond="1090" startIntensity="0" endIntensity="100" settings="INTENSITY" />
+      </channel>
+    </SeqProp>
+    <SeqProp id="8039dd09-8206-419d-93da-31fe52ee33ef" name="SM2 Splat" EnablePixelChannels="0" OverlayMotionRows="0">
+      <channel row="0" col="0" color="0">
+        <effect startCentisecond="700" endCentisecond="740" startIntensity="100" endIntensity="0" settings="INTENSITY" />
+      </channel>
+    </SeqProp>
+    <SeqProp id="ef4837e2-d68d-4c3a-8e7f-74b99ad9a840" name="SM1 Arm 1" EnablePixelChannels="0" OverlayMotionRows="0">
+      <channel row="0" col="0" color="0">
+        <effect startCentisecond="0" endCentisecond="200" startIntensity="0" endIntensity="100" settings="INTENSITY" />
+        <effect startCentisecond="200" endCentisecond="500" intensity="100" settings="INTENSITY" />
+      </channel>
+    </SeqProp>
+    <SeqProp id="38f06b0c-f9b5-4780-abaf-511151a5500b" name="Snow Ball 1" EnablePixelChannels="0" OverlayMotionRows="0">
+      <channel row="0" col="0" color="0">
+        <effect startCentisecond="620" endCentisecond="650" startIntensity="0" endIntensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1000" endCentisecond="1030" startIntensity="0" endIntensity="100" settings="INTENSITY" />
+      </channel>
+    </SeqProp>
+    <SeqProp id="18d6bf52-32f2-4bad-85f6-74aa53d9e987" name="Snow Ball 3" EnablePixelChannels="0" OverlayMotionRows="0">
+      <channel row="0" col="0" color="0">
+        <effect startCentisecond="660" endCentisecond="690" startIntensity="0" endIntensity="100" settings="INTENSITY" />
+        <effect startCentisecond="1040" endCentisecond="1070" startIntensity="0" endIntensity="100" settings="INTENSITY" />
+      </channel>
+    </SeqProp>
+    <SeqProp id="86f31be4-9bd7-4e08-b40e-b9d949f72895" name="SM1 Arm 2" EnablePixelChannels="0" OverlayMotionRows="0">
+      <channel row="0" col="0" color="0">
+        <effect startCentisecond="500" endCentisecond="940" intensity="100" settings="INTENSITY" />
+      </channel>
+    </SeqProp>
+  </SequenceProps>
+  <ArchivedProps />
+  <RgbAggregates />
+  <TimingGrids>
+    <TimingGridFree name="Freeform 1">
+      <timing centisecond="0" />
+      <timing centisecond="10" />
+      <timing centisecond="20" />
+      <timing centisecond="30" />
+      <timing centisecond="40" />
+      <timing centisecond="50" />
+      <timing centisecond="60" />
+      <timing centisecond="70" />
+      <timing centisecond="80" />
+      <timing centisecond="90" />
+      <timing centisecond="100" />
+      <timing centisecond="110" />
+      <timing centisecond="120" />
+      <timing centisecond="130" />
+      <timing centisecond="140" />
+      <timing centisecond="150" />
+      <timing centisecond="160" />
+      <timing centisecond="170" />
+      <timing centisecond="180" />
+      <timing centisecond="190" />
+      <timing centisecond="200" />
+      <timing centisecond="210" />
+      <timing centisecond="220" />
+      <timing centisecond="230" />
+      <timing centisecond="240" />
+      <timing centisecond="250" />
+      <timing centisecond="260" />
+      <timing centisecond="270" />
+      <timing centisecond="280" />
+      <timing centisecond="290" />
+      <timing centisecond="300" />
+      <timing centisecond="310" />
+      <timing centisecond="320" />
+      <timing centisecond="330" />
+      <timing centisecond="340" />
+      <timing centisecond="350" />
+      <timing centisecond="360" />
+      <timing centisecond="370" />
+      <timing centisecond="380" />
+      <timing centisecond="390" />
+      <timing centisecond="400" />
+      <timing centisecond="410" />
+      <timing centisecond="420" />
+      <timing centisecond="430" />
+      <timing centisecond="440" />
+      <timing centisecond="450" />
+      <timing centisecond="460" />
+      <timing centisecond="470" />
+      <timing centisecond="480" />
+      <timing centisecond="490" />
+      <timing centisecond="500" />
+      <timing centisecond="510" />
+      <timing centisecond="520" />
+      <timing centisecond="530" />
+      <timing centisecond="540" />
+      <timing centisecond="550" />
+      <timing centisecond="560" />
+      <timing centisecond="570" />
+      <timing centisecond="580" />
+      <timing centisecond="590" />
+      <timing centisecond="600" />
+      <timing centisecond="610" />
+      <timing centisecond="620" />
+      <timing centisecond="630" />
+      <timing centisecond="640" />
+      <timing centisecond="650" />
+      <timing centisecond="660" />
+      <timing centisecond="670" />
+      <timing centisecond="680" />
+      <timing centisecond="690" />
+      <timing centisecond="700" />
+      <timing centisecond="710" />
+      <timing centisecond="720" />
+      <timing centisecond="730" />
+      <timing centisecond="740" />
+      <timing centisecond="750" />
+      <timing centisecond="760" />
+      <timing centisecond="770" />
+      <timing centisecond="780" />
+      <timing centisecond="790" />
+      <timing centisecond="800" />
+      <timing centisecond="810" />
+      <timing centisecond="820" />
+      <timing centisecond="830" />
+      <timing centisecond="840" />
+      <timing centisecond="850" />
+      <timing centisecond="860" />
+      <timing centisecond="870" />
+      <timing centisecond="880" />
+      <timing centisecond="890" />
+      <timing centisecond="900" />
+      <timing centisecond="910" />
+      <timing centisecond="920" />
+      <timing centisecond="930" />
+      <timing centisecond="940" />
+      <timing centisecond="950" />
+      <timing centisecond="960" />
+      <timing centisecond="970" />
+      <timing centisecond="980" />
+      <timing centisecond="990" />
+      <timing centisecond="1000" />
+      <timing centisecond="1010" />
+      <timing centisecond="1020" />
+      <timing centisecond="1030" />
+      <timing centisecond="1040" />
+      <timing centisecond="1050" />
+      <timing centisecond="1060" />
+      <timing centisecond="1070" />
+      <timing centisecond="1080" />
+      <timing centisecond="1090" />
+      <timing centisecond="1100" />
+      <timing centisecond="1110" />
+      <timing centisecond="1120" />
+      <timing centisecond="1130" />
+      <timing centisecond="1140" />
+      <timing centisecond="1150" />
+      <timing centisecond="1160" />
+      <timing centisecond="1170" />
+      <timing centisecond="1180" />
+      <timing centisecond="1190" />
+      <timing centisecond="1200" />
+      <timing centisecond="1210" />
+      <timing centisecond="1220" />
+      <timing centisecond="1230" />
+      <timing centisecond="1240" />
+      <timing centisecond="1250" />
+      <timing centisecond="1260" />
+      <timing centisecond="1270" />
+      <timing centisecond="1280" />
+      <timing centisecond="1290" />
+      <timing centisecond="1300" />
+      <timing centisecond="1310" />
+      <timing centisecond="1320" />
+      <timing centisecond="1330" />
+      <timing centisecond="1340" />
+      <timing centisecond="1350" />
+      <timing centisecond="1360" />
+      <timing centisecond="1370" />
+      <timing centisecond="1380" />
+      <timing centisecond="1390" />
+      <timing centisecond="1400" />
+      <timing centisecond="1410" />
+      <timing centisecond="1420" />
+      <timing centisecond="1430" />
+      <timing centisecond="1440" />
+      <timing centisecond="1450" />
+      <timing centisecond="1460" />
+      <timing centisecond="1470" />
+      <timing centisecond="1480" />
+      <timing centisecond="1490" />
+      <timing centisecond="1500" />
+      <timing centisecond="1510" />
+      <timing centisecond="1520" />
+      <timing centisecond="1530" />
+      <timing centisecond="1540" />
+      <timing centisecond="1550" />
+      <timing centisecond="1560" />
+      <timing centisecond="1570" />
+      <timing centisecond="1580" />
+      <timing centisecond="1590" />
+      <timing centisecond="1600" />
+      <timing centisecond="1610" />
+      <timing centisecond="1620" />
+      <timing centisecond="1630" />
+      <timing centisecond="1640" />
+      <timing centisecond="1650" />
+      <timing centisecond="1660" />
+      <timing centisecond="1670" />
+      <timing centisecond="1680" />
+      <timing centisecond="1690" />
+    </TimingGridFree>
+  </TimingGrids>
+  <BeatView />
+  <PropViews>
+    <PropView name="Show All Items" verson="2">
+      <ViewMember id="762a9673-a52e-4375-a678-530ca3b35136" category="Item_Summary" />
+      <ViewMember id="ef4837e2-d68d-4c3a-8e7f-74b99ad9a840" category="Item_Summary" />
+      <ViewMember id="86f31be4-9bd7-4e08-b40e-b9d949f72895" category="Item_Summary" />
+      <ViewMember id="8667ebf5-ba20-4ab8-8b4c-39012a56e579" category="Item_Summary" />
+      <ViewMember id="8039dd09-8206-419d-93da-31fe52ee33ef" category="Item_Summary" />
+      <ViewMember id="38f06b0c-f9b5-4780-abaf-511151a5500b" category="Item_Summary" />
+      <ViewMember id="71ab952e-5e75-41ab-930d-edd8aa92a4b2" category="Item_Summary" />
+      <ViewMember id="18d6bf52-32f2-4bad-85f6-74aa53d9e987" category="Item_Summary" />
+    </PropView>
+  </PropViews>
+  <MotionPaks />
+  <pictures />
+</sequence>
